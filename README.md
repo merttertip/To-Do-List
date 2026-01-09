@@ -1,4 +1,4 @@
-<h1>Coffee Project</h1>
+<h1>To Do List</h1>
 
 <p>
     Tarayıcı üzerinde çalışan basit bir not uygulaması.
